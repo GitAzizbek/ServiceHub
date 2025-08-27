@@ -1,6 +1,10 @@
 venv/
 env/
 .env/
+<<<<<<< Updated upstream
+=======
+.env
+>>>>>>> Stashed changes
 
 db.sqlite3
 
