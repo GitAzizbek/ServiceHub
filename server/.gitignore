@@ -1,6 +1,7 @@
 venv/
 env/
 .env/
+.env
 
 db.sqlite3
 
