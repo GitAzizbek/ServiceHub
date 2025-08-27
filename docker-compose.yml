@@ -1,0 +1,12 @@
+services:
+  server:
+    build:
+      context: .
+    ports:
+      - "${HTTP_PORT}:${HTTP_PORT}"
+    volumes:
+      - ./server:/server
+
+    command: >
+      sh -c "python manage.py runserver 0.0.0.0:${HTTP_PORT}"
+
